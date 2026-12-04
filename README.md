@@ -36,7 +36,7 @@ https://models.litellm.ai/?q=gpt-nano
 |gpt-5-nano | azure/gpt-5-nano | 0.40 dollars | 
 |gpt-3.5-turbo | gpt-3.5-turbo | 1.50 dollars |
 
-#  Points pratiques 
+##  Points pratiques 
 
 
 * Lancer une évaluations :
