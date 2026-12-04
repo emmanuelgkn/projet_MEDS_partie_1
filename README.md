@@ -15,13 +15,15 @@ dans le SYSTEM_PROMPT
 
 
 
-# Hyperparamètres de l'expérience
+## Hyperparamètres de l'expérience
 
 Pour checker ses crédits et ses clés : https://litellm.isir.upmc.fr/ui/login/?redirect_to=https%3A%2F%2Flitellm.isir.upmc.fr%2Fui%2F puis virtual keys puis keys  
 
-k : nb de passe = 3
+<trial_count> : nb de passe = 3
 
-modèle testé : 
+<task_count> : nombre de tache = 10
+
+modèles testés : 
 
 https://models.litellm.ai/?q=gpt-nano
 
