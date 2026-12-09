@@ -57,7 +57,8 @@ https://models.litellm.ai/?q=gpt-nano
 * Lancer une évaluations :
 
 ```bash
-TAU2_CONV_LANGUAGE=<langue> (fr pour français, en pour anglais) uv run tau2 run --domain <domain> 
+	TAU2_CONV_LANGUAGE=<langue> (fr pour français, en pour anglais) 
+	uv run tau2 run --domain <domain> 
 	--agent-llm <llm_name> 
 	--agent-llm-args <arguments to pass to the agents> (ex : {"temperature" : 0.5})
 	--user-llm <llm_name>
