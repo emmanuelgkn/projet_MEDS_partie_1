@@ -1,4 +1,19 @@
+## Orga Fichier 
+
+meds_language.py > ./src/tau2/.
+
+llm_agent.py > ./src/tau2/agents/.
+
+user_simulator.py > ./src/tau2/user/.
+
+evaluate_nl_assertion.py > ./src/tau2/evaluator/.
+
+evaluator_communicate.py > ./src/tau2/evaluator/.
+
+
+
 ## Changement de Prompt
+
 
 * User : UserSimulator > ./src/tau2/user/user_simulator.py 
 Ajouter le prompt : you will answer in  <INSERT_LANGUAGE> dans les différents SYSTEM_PROMPT
@@ -62,6 +77,8 @@ uv run tau2 view --dir <dossier contenant les fichiers simulations> (dans tau2/d
 		--only-show-failed (voir uniquement les tâches qui ont échoué) 
 		--only-show-all-failed (voir les tâches qui ont échoué dans tous les essais).
 ```
+
+
 
 
 
