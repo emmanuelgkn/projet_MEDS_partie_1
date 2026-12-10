@@ -14,23 +14,6 @@ evaluator_communicate.py > ./src/tau2/evaluator/.
 
 
 
-## Changement de Prompt
-
-
-* User : UserSimulator > ./src/tau2/user/user_simulator.py 
-Ajouter le prompt : you will answer in  <INSERT_LANGUAGE> dans les différents SYSTEM_PROMPT
-
-
-* Agent : LLMAgent > ./src/tau2/agent/llm_agent.py 
-Ajouter le prompt : you will answer in <INSERT_LANGUAGE>
-dans les différents SYSTEM_PROMPT
-
-
-* evaluator NLP : evaluate_nl_assertion > ./src/tau2/evaluator/evaluator_nl_assertions 
-Ajouter le prompt : you will translate the nl_assertion in <INSERT_LANGUAGE>
-dans le SYSTEM_PROMPT
-
-
 
 ## Hyperparamètres de l'expérience
 
