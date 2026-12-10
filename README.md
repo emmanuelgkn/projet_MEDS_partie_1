@@ -1,4 +1,6 @@
-## Orga Fichier 
+## Orga des nouveaux fichiers
+
+Merci de mettre les nouveaux fichiers sur vos dépôts locaux aux paths suivant : 
 
 meds_language.py > ./src/tau2/.
 
@@ -82,7 +84,7 @@ uv run tau2 view --dir <dossier contenant les fichiers simulations> (dans tau2/d
 
 ##  Mettre les resultats 
 
-(Rapport)[https://letx.app/editor/445aa1c6-b17a-4973-bcb9-f11a75083fa6?docId=d2ff8985-c3ef-4591-9412-df59fdcabef2]
+[Rapport](https://letx.app/editor/445aa1c6-b17a-4973-bcb9-f11a75083fa6?docId=d2ff8985-c3ef-4591-9412-df59fdcabef2)
 
 Une sous partie par domaine à partir de la partie 3 : vos expériences que vous avez mené (adaptations du protocole expérimental, les tasks choisis et les critères qui vous ont conduit à ce choix, si vous utiliser des modes style oracle, etc)
 
