@@ -2,8 +2,6 @@
 import os
 import subprocess
 
-from config import TASK_IDS
-
 # Languages to evaluate
 LANGUAGES = ["en", "fr"]
 
@@ -16,7 +14,7 @@ USER_MODEL = "gpt-5-nano"  # de même
 NUM_TRIALS = 3
 
 SEED=5 #Changer pour la reproductivité
-
+MAX_STEPS=200
 
 
 
@@ -58,6 +56,7 @@ for language in LANGUAGES:
         "--num-trials", str(NUM_TRIALS),
         "--task-ids", 
         *TASK_IDS,
+        "--max-steps", str(MAX_STEPS),
         "--save-to", save_name,
         "--seed", str(SEED)
     ]
