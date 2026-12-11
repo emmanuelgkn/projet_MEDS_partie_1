@@ -42,6 +42,12 @@ https://models.litellm.ai/?q=gpt-nano
 
 * Lancer une évaluations :
 
+2 manières : 
+
+---------------------------------------------------------------------------
+
+1. A la main
+
 ```bash
 	TAU2_CONV_LANGUAGE=<langue> (fr pour français, en pour anglais) 
 	uv run tau2 run --domain <domain> 
@@ -53,6 +59,13 @@ https://models.litellm.ai/?q=gpt-nano
 	--num-tasks <task_count>
 	--task-ids <specific id of the task> (regarder dans tau2/data/tau2/domains/nom_du_domaine_choisi/tasks.json)
 ```
+
+2. En complétant script_test_auto.py :
+
+```bash 
+uv run script_test_auto.py
+```
+----------------------------------------------------------------------------
 
 génère des résultats sur /data/simulations.
 
